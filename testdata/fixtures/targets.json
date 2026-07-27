@@ -1,0 +1,101 @@
+{
+  "jsonapi": { "version": "1.0" },
+  "data": [
+    {
+      "type": "target",
+      "id": "cli-target-keep",
+      "attributes": {
+        "display_name": "acme/service-b",
+        "url": null,
+        "is_private": true,
+        "created_at": "2024-01-01T00:00:00.000Z"
+      },
+      "relationships": {
+        "integration": {
+          "data": {
+            "type": "integration",
+            "id": "cli-int-id",
+            "attributes": { "integration_type": "cli" }
+          }
+        }
+      }
+    },
+    {
+      "type": "target",
+      "id": "cli-target-dup",
+      "attributes": {
+        "display_name": "acme/service-b",
+        "url": null,
+        "is_private": true,
+        "created_at": "2025-01-01T00:00:00.000Z"
+      },
+      "relationships": {
+        "integration": {
+          "data": {
+            "type": "integration",
+            "id": "cli-int-id",
+            "attributes": { "integration_type": "cli" }
+          }
+        }
+      }
+    },
+    {
+      "type": "target",
+      "id": "scm-source-target",
+      "attributes": {
+        "display_name": "acme/service-a",
+        "url": "https://github.com/acme/service-a",
+        "is_private": false,
+        "created_at": "2024-01-01T00:00:00.000Z"
+      },
+      "relationships": {
+        "integration": {
+          "data": {
+            "type": "integration",
+            "id": "ghe-int-id",
+            "attributes": { "integration_type": "github-enterprise" }
+          }
+        }
+      }
+    },
+    {
+      "type": "target",
+      "id": "scm-dest-target",
+      "attributes": {
+        "display_name": "acme/service-a",
+        "url": "https://github.com/acme/service-a",
+        "is_private": false,
+        "created_at": "2025-01-01T00:00:00.000Z"
+      },
+      "relationships": {
+        "integration": {
+          "data": {
+            "type": "integration",
+            "id": "gca-int-id",
+            "attributes": { "integration_type": "github-cloud-app" }
+          }
+        }
+      }
+    },
+    {
+      "type": "target",
+      "id": "no-key-target",
+      "attributes": {
+        "display_name": "airflow-snyk-fix-abc-SnykCode",
+        "url": null,
+        "is_private": true,
+        "created_at": "2025-01-01T00:00:00.000Z"
+      },
+      "relationships": {
+        "integration": {
+          "data": {
+            "type": "integration",
+            "id": "cli-int-id",
+            "attributes": { "integration_type": "cli" }
+          }
+        }
+      }
+    }
+  ],
+  "links": {}
+}

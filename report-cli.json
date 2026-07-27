@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "generated_at": "2026-07-27T20:16:30.684913Z",
+  "snyk_tenant": "api.snyk.io",
+  "scope": "org",
+  "integration": "cli",
+  "targets": null,
+  "summary": {
+    "orgs_scanned": 1,
+    "orgs_skipped_missing_integration": 0,
+    "targets_scanned": 7,
+    "targets_skipped_no_match_key": 0,
+    "duplicate_matches": 0,
+    "targets_deleted": 0,
+    "targets_failed": 0
+  }
+}
